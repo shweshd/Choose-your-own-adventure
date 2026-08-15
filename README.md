@@ -48,13 +48,13 @@ Choose-Your-Own-Adventure-Game/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/shweshd/Choose-Your-Own-Adventure-Game.git
+git clone https://github.com/shweshd/Choose-your-own-adventure.git
 ```
 
 ### 2. Open the project folder
 
 ```bash
-cd Choose-Your-Own-Adventure-Game
+cd Choose-your-own-adventure
 ```
 
 ### 3. Run the game
